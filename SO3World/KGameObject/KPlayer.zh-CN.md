@@ -180,13 +180,6 @@
 [`GetBookList`](#KPlayer_GetBookList)
 [`GetBookSegmentList`](#KPlayer_GetBookSegmentList)
 
-### 好友方法
-
-[`GetFellowshipGroupInfo`](#KPlayer_GetFellowshipGroupInfo)
-[`GetFellowshipInfo`](#KPlayer_GetFellowshipInfo)
-[`GetFoeInfo`](#KPlayer_GetFoeInfo)
-[`SetFellowshipRemark`](#KPlayer_SetFellowshipRemark)
-
 ### 装备方法
 
 [`GetRepresentID`](#KPlayer_GetRepresentID)
@@ -225,7 +218,6 @@
 [`WindowSelect`](#KPlayer_WindowSelect)
 [`CanDialog`](#KPlayer_CanDialog)
 [`CanApplyDuel`](#KPlayer_CanApplyDuel)
-[`CanAddFoe`](#KPlayer_CanAddFoe)
 
 ### 其他方法
 
@@ -649,30 +641,6 @@
 
  > (`table` tSegmentList) KPlayer:GetBookSegmentList(`number` dwBookID)
 
-* <h4 id="KPlayer_GetFellowshipGroupInfo">GetFellowshipGroupInfo</h4>
-
-获取好友分组信息。
-
- > (`table` tGroupInfo) KPlayer:GetFellowshipGroupInfo()
-
-* <h4 id="KPlayer_GetFellowshipInfo">GetFellowshipInfo</h4>
-
-获取好友信息。
-
- > (`table` tFellowship) KPlayer:GetFellowshipInfo(`number` dwPlayerID)
-
-* <h4 id="KPlayer_GetFoeInfo">GetFoeInfo</h4>
-
-获取仇人信息。
-
- > (`table` tFoeInfo) KPlayer:GetFoeInfo(`number` dwPlayerID)
-
-* <h4 id="KPlayer_SetFellowshipRemark">SetFellowshipRemark</h4>
-
-设置好友备注。
-
- > (`void`) KPlayer:SetFellowshipRemark(`number` dwPlayerID, `string` szRemark)
-
 * <h4 id="KPlayer_GetRepresentID">GetRepresentID</h4>
 
 获取外观 ID。
@@ -820,12 +788,6 @@
 检查是否可以申请切磋。
 
  > (`boolean` bCanApply) KPlayer:CanApplyDuel(`number` dwTargetID)
-
-* <h4 id="KPlayer_CanAddFoe">CanAddFoe</h4>
-
-检查是否可以添加为仇人。
-
- > (`boolean` bCanAdd) KPlayer:CanAddFoe(`number` dwTargetID)
 
 * <h4 id="KPlayer_GetMaxExamPrint">GetMaxExamPrint</h4>
 

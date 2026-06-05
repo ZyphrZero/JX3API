@@ -180,13 +180,6 @@ Notes:
 [`GetBookList`](#KPlayer_GetBookList)
 [`GetBookSegmentList`](#KPlayer_GetBookSegmentList)
 
-### Fellowship Methods
-
-[`GetFellowshipGroupInfo`](#KPlayer_GetFellowshipGroupInfo)
-[`GetFellowshipInfo`](#KPlayer_GetFellowshipInfo)
-[`GetFoeInfo`](#KPlayer_GetFoeInfo)
-[`SetFellowshipRemark`](#KPlayer_SetFellowshipRemark)
-
 ### Equipment Methods
 
 [`GetRepresentID`](#KPlayer_GetRepresentID)
@@ -225,7 +218,6 @@ Notes:
 [`WindowSelect`](#KPlayer_WindowSelect)
 [`CanDialog`](#KPlayer_CanDialog)
 [`CanApplyDuel`](#KPlayer_CanApplyDuel)
-[`CanAddFoe`](#KPlayer_CanAddFoe)
 
 ### Misc Methods
 
@@ -649,30 +641,6 @@ Gets book segment list.
 
  > (`table` tSegmentList) KPlayer:GetBookSegmentList(`number` dwBookID)
 
-* <h4 id="KPlayer_GetFellowshipGroupInfo">GetFellowshipGroupInfo</h4>
-
-Gets fellowship group information.
-
- > (`table` tGroupInfo) KPlayer:GetFellowshipGroupInfo()
-
-* <h4 id="KPlayer_GetFellowshipInfo">GetFellowshipInfo</h4>
-
-Gets fellowship information.
-
- > (`table` tFellowship) KPlayer:GetFellowshipInfo(`number` dwPlayerID)
-
-* <h4 id="KPlayer_GetFoeInfo">GetFoeInfo</h4>
-
-Gets foe information.
-
- > (`table` tFoeInfo) KPlayer:GetFoeInfo(`number` dwPlayerID)
-
-* <h4 id="KPlayer_SetFellowshipRemark">SetFellowshipRemark</h4>
-
-Sets fellowship remark.
-
- > (`void`) KPlayer:SetFellowshipRemark(`number` dwPlayerID, `string` szRemark)
-
 * <h4 id="KPlayer_GetRepresentID">GetRepresentID</h4>
 
 Gets represent (appearance) ID.
@@ -820,12 +788,6 @@ Checks if dialog is possible.
 Checks if duel application is possible.
 
  > (`boolean` bCanApply) KPlayer:CanApplyDuel(`number` dwTargetID)
-
-* <h4 id="KPlayer_CanAddFoe">CanAddFoe</h4>
-
-Checks if a player can be added as foe.
-
- > (`boolean` bCanAdd) KPlayer:CanAddFoe(`number` dwTargetID)
 
 * <h4 id="KPlayer_GetMaxExamPrint">GetMaxExamPrint</h4>
 

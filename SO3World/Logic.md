@@ -13,7 +13,7 @@ Game logic functions for player, scene, and target operations.
 [`GetClientTeam`](#GetClientTeam)
 [`GetTeamClient`](#GetTeamClient)
 [`GetTongClient`](#GetTongClient)
-[`GetFellowshipCardClient`](#GetFellowshipCardClient)
+[`GetSocialManagerClient`](#GetSocialManagerClient)
 
 ## Scene Functions
 
@@ -74,11 +74,11 @@ Gets the guild client object.
 
  > ([`KTongClient`](./KClient/KTongClient.md) tongClient) GetTongClient()
 
-* <h4 id="GetFellowshipCardClient">GetFellowshipCardClient</h4>
+* <h4 id="GetSocialManagerClient">GetSocialManagerClient</h4>
 
-Gets the fellowship card client object.
+Gets the social manager client object.
 
- > ([`KFellowshipCardClient`](./KClient/KFellowshipCardClient.md) cardClient) GetFellowshipCardClient()
+ > ([`KSocialManagerClient`](./KClient/KSocialManagerClient.md) socialClient) GetSocialManagerClient()
 
 * <h4 id="GetClientScene">GetClientScene</h4>
 

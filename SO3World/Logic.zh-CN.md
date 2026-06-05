@@ -13,7 +13,7 @@
 [`GetClientTeam`](#GetClientTeam)
 [`GetTeamClient`](#GetTeamClient)
 [`GetTongClient`](#GetTongClient)
-[`GetFellowshipCardClient`](#GetFellowshipCardClient)
+[`GetSocialManagerClient`](#GetSocialManagerClient)
 
 ## 场景函数
 
@@ -74,11 +74,11 @@
 
  > ([`KTongClient`](./KClient/KTongClient.zh-CN.md) tongClient) GetTongClient()
 
-* <h4 id="GetFellowshipCardClient">GetFellowshipCardClient</h4>
+* <h4 id="GetSocialManagerClient">GetSocialManagerClient</h4>
 
-获取好友名片客户端对象。
+获取社交管理客户端对象。
 
- > ([`KFellowshipCardClient`](./KClient/KFellowshipCardClient.zh-CN.md) cardClient) GetFellowshipCardClient()
+ > ([`KSocialManagerClient`](./KClient/KSocialManagerClient.zh-CN.md) socialClient) GetSocialManagerClient()
 
 * <h4 id="GetClientScene">GetClientScene</h4>
 
