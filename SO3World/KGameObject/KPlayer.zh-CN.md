@@ -8,6 +8,7 @@
 
 - 通过 `GetClientPlayer()`、`GetControlPlayer()`、`GetPlayer()` 获取
 - 客户端玩家是本地玩家，控制玩家在某些场景下可能不同
+- 2026-06-05 运行时已验证：当前客户端 `KPlayer.nVigor` 为 `number`，旧字段名 `nCurrentVigor` 和 `nOnPracticeRoom` 在 `GetClientPlayer()` / `GetControlPlayer()` / `GetPlayer(dwID)` 上均为 `nil`
 
 ## 属性
 
@@ -23,12 +24,11 @@
 | `dwForceID` | `number` | 势力 ID |
 | `nLevel` | `number` | 玩家等级 |
 | `nExperience` | `number` | 当前经验值 |
-| `nOnPracticeRoom` | `number` | 修炼房状态 |
 | `nCurrentStamina` | `number` | 当前体力 |
 | `nCurrentThew` | `number` | 当前精力 |
 | `nMaxStamina` | `number` | 最大体力 |
 | `nMaxThew` | `number` | 最大精力 |
-| `nCurrentVigor` | `number` | 当前活力（制造用） |
+| `nVigor` | `number` | 当前活力（制造用） |
 | `nBattleFieldSide` | `number` | 战场阵营 |
 | `dwSchoolID` | `number` | 门派 ID |
 | `nGender` | `number` | 性别 |

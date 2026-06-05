@@ -8,6 +8,7 @@ Notes:
 
 - Obtained via `GetClientPlayer()`, `GetControlPlayer()`, `GetPlayer()`
 - Client player is the local player, control player may differ in certain scenarios
+- Runtime verified on 2026-06-05: current client exposes `KPlayer.nVigor` as `number`; old field names `nCurrentVigor` and `nOnPracticeRoom` return `nil` on `GetClientPlayer()`, `GetControlPlayer()`, and `GetPlayer(dwID)`
 
 ## Properties
 
@@ -23,12 +24,11 @@ Notes:
 | `dwForceID` | `number` | Force ID |
 | `nLevel` | `number` | Player level |
 | `nExperience` | `number` | Current experience |
-| `nOnPracticeRoom` | `number` | Practice room status |
 | `nCurrentStamina` | `number` | Current stamina |
 | `nCurrentThew` | `number` | Current thew |
 | `nMaxStamina` | `number` | Maximum stamina |
 | `nMaxThew` | `number` | Maximum thew |
-| `nCurrentVigor` | `number` | Current vigor (energy for crafting) |
+| `nVigor` | `number` | Current vigor (energy for crafting) |
 | `nBattleFieldSide` | `number` | Battlefield side |
 | `dwSchoolID` | `number` | School (sect) ID |
 | `nGender` | `number` | Gender |
